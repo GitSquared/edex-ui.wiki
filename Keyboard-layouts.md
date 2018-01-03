@@ -32,6 +32,17 @@ When the keyboard is in a "special" state - when a key like Shift, Control or Al
 Since sequences for special keys like delete, enter, or control+A are invalid JSON characters, special `~~~CTRLSEQx~~~` sequences (where `x` is an integer from 1 to 21) are used instead. They are replaced by the correct UTF8 character by the parser. The list of all CTRLSEQ characters is on the fifth line of [keyboard.class.js](https://github.com/GitSquared/edex-ui/tree/master/src/classes/keyboard.class.js). You might need a special text editor to see them correctly.
 
 Another type of parsed sequences are `ESCAPED|--` commands. They are not forwarded to the shell and instead trigger special actions on the keyboard, eg: `ESCAPED|-- SHIFT: LEFT`.
+
+Here is a key example:
+```json
+{
+    "name": "R",
+    "cmd": "r",
+    "shift_cmd": "R",
+    "ctrl_cmd": "~~~CTRLSEQ8~~~",
+    "alt_cmd": "~~~CTRLSEQ1~~~r"
+}
+```
 ***
 
 *In practice, this rule is not enforced.
