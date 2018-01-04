@@ -1,4 +1,4 @@
-The settings.json file stores all your parameters. Listed below are the accepted key/value pairs and what they affect.
+The settings.json file stores all your parameters. This file is located in [userData](https://github.com/GitSquared/edex-ui/wiki/userData)`/settings.json`. Listed below are the accepted key/value pairs and what they affect.
 
 Key | Expected value | Default value | Description
 --- | -------------- | ------------- | -----------
