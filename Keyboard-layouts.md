@@ -3,7 +3,7 @@ Keyboard layouts are .json files containing a list of keys to form the on-screen
 ## Keyboard layout codes
 Keyboard layouts are identified by a code with the format `language-REGION`*, eg: `en-US` for american english.
 
-A "valid" code is any [provided layouts](https://github.com/GitSquared/edex-ui/tree/master/src/assets/kb_layouts)' filename (without the .json extension), and/or the name of any user-provided layout you might have copied in the [userData](https://github.com/GitSquared/edex-ui/wiki/userData)/keyboards folder.
+A "valid" code is any [provided layouts](https://github.com/GitSquared/edex-ui/tree/master/src/assets/kb_layouts)' filename (without the .json extension), and/or the name of any user-provided layout you might have copied in the [userData](https://github.com/GitSquared/edex-ui/wiki/userData)`/keyboards` folder.
 
 ## Keyboard layout structure
 The layout is organized by rows (see below). Each row contains an array of keys that will be parsed in order by `keyboard.class.js`, from left to right.
