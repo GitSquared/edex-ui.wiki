@@ -1,4 +1,8 @@
 Themes are .json files that sets the UI's fonts and colors.
+You can quickly switch themes by navigating to the [userData](https://github.com/GitSquared/edex-ui/wiki/userData)`/themes` folder and clicking/tapping a theme file on the filesystem display, but you will need to edit your [settings file](https://github.com/GitSquared/edex-ui/wiki/settings.json) to make any change permanent.
+
+## Included themes
+As of this writing there are 5 themes included in eDEX ([see this directory for more up-to-date information](https://github.com/GitSquared/edex-ui/tree/master/src/assets/themes)). They are mirrored in the [userData](https://github.com/GitSquared/edex-ui/wiki/userData)`/themes` folder. If you want to create your own theme, you should save it as a new file instead of overwriting an included theme, otherwise it will get removed the next time you launch eDEX.
 
 ## Theme names
 Themes are identified by their filename, without the `.json` extension.
@@ -9,4 +13,100 @@ Provided themes' names might or might not be references to science-fiction movie
 
 
 ## Themes structure
-_will get documented soon™️_
+
+<div class="tg-wrap"><table style="undefined;table-layout: fixed; width: 550px">
+<colgroup>
+<col style="width: 90px">
+<col style="width: 135px">
+<col style="width: 325px">
+</colgroup>
+  <tr>
+    <td rowspan="6"><br>colors</td>
+    <td>r</td>
+    <td>Red value for the main color.</td>
+  </tr>
+  <tr>
+    <td>g</td>
+    <td>Green value for the main color.</td>
+  </tr>
+  <tr>
+    <td>b</td>
+    <td>Blue value for the main color.</td>
+  </tr>
+  <tr>
+    <td>black</td>
+    <td>Fallback all-black color. You should set this to white for an inverted (bright) theme.</td>
+  </tr>
+  <tr>
+    <td>light_black</td>
+    <td>Background color.<br></td>
+  </tr>
+  <tr>
+    <td>grey</td>
+    <td>Color used for the background dots effect.</td>
+  </tr>
+  <tr>
+    <td rowspan="2"><br>cssvars</td>
+    <td>font_main</td>
+    <td>Main font.*</td>
+  </tr>
+  <tr>
+    <td>font_main_light</td>
+    <td>Lighter font used for subtitles.*</td>
+  </tr>
+  <tr>
+    <td rowspan="13"><br>terminal</td>
+    <td>fontFamily</td>
+    <td>(Monospace) font used for the terminal.*</td>
+  </tr>
+  <tr>
+    <td>fontSize</td>
+    <td>Terminal font size in pixels. Default to 15.</td>
+  </tr>
+  <tr>
+    <td>fontWeight</td>
+    <td>Font weight, defined using CSS values. Default to normal.<br></td>
+  </tr>
+  <tr>
+    <td>fontWeightBold</td>
+    <td>Font weight for text signaled as bold. Setting this to the same value as fontWeight will disable bold text in the terminal.</td>
+  </tr>
+  <tr>
+    <td>letterSpacing</td>
+    <td>Additional space between letters in pixels. Default to 0.</td>
+  </tr>
+  <tr>
+    <td>lineHeight</td>
+    <td>Line height multiplier. Default to 1.</td>
+  </tr>
+  <tr>
+    <td>cursorStyle</td>
+    <td>One of underline, block, bar.</td>
+  </tr>
+  <tr>
+    <td>cursorBlink</td>
+    <td>(Boolean) Whether the cursor should blink or not.</td>
+  </tr>
+  <tr>
+    <td>foreground</td>
+    <td>Color for regular terminal text.<br></td>
+  </tr>
+  <tr>
+    <td>background</td>
+    <td>Terminal background. If set to a transparent value you must set allowTransparency to true.</td>
+  </tr>
+  <tr>
+    <td>cursor</td>
+    <td>Color of the cursor.</td>
+  </tr>
+  <tr>
+    <td>cursorAccent</td>
+    <td>Accent color for the cursor.</td>
+  </tr>
+  <tr>
+    <td>selection</td>
+    <td>Color for selected text. Using a semi-transparent rgba value is recommended.</td>
+  </tr>
+</table></div>
+
+*Please see [the Fonts page](https://github.com/GitSquared/edex-ui/wiki/Fonts) for more information about available fonts.
