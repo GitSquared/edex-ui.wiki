@@ -55,7 +55,7 @@ Provided themes' names might or might not be references to science-fiction movie
     <td>Lighter font used for subtitles.*</td>
   </tr>
   <tr>
-    <td rowspan="13"><br>terminal</td>
+    <td rowspan="14"><br>terminal</td>
     <td>fontFamily</td>
     <td>(Monospace) font used for the terminal.*</td>
   </tr>
@@ -107,6 +107,10 @@ Provided themes' names might or might not be references to science-fiction movie
     <td>selection</td>
     <td>Color for selected text. Using a semi-transparent rgba value is recommended.</td>
   </tr>
+  <tr>
+    <td>allowTransparency</td>
+    <td>(boolean) Whether to allow the background to be (semi-)transparent.</td>
+  </tr>
 </table></div>
 
 *Please see [the Fonts page](https://github.com/GitSquared/edex-ui/wiki/Fonts) for more information about available fonts.
@@ -114,9 +118,9 @@ Provided themes' names might or might not be references to science-fiction movie
 ### `injectCSS`: hack away
 In addition to the values listed above, a theme file can also provide an `injectCSS` string - *this is where the fun begins*.
 
-As the name suggest, this string will be embedded in a `<style>` element by the theme loader script. Note that any `<` or `>` character will be converted to an html code to avoid HTML/JS injection.
+As the name suggest, this string will be embedded in a `<style>` element by the theme loader script. Note that any `<` character will be converted to an html code to avoid HTML/JS injection.
 
-This gives you total control over the style of eDEX and allows for advanced themes. Here are some suggestions if you want to start experimenting:
+This gives you total control over the styling of eDEX and allows for advanced themes. Here are some suggestions if you want to start experimenting:
 - Change the background to something more funky than a dots grid - perhaps (an embedded image?)[https://ezgif.com/image-to-datauri)
 - Change the page's layout (perhaps put the terminal on the right edge of the screen so it's aligned with the keyboard?)
 - Scale the keyboard to make it the perfect size for using eDEX on the tactile screen of your choice
