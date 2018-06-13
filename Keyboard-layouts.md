@@ -1,4 +1,5 @@
 Keyboard layouts are .json files containing a list of keys to form the on-screen keyboard.
+You can quickly switch layouts by navigating to the [userData](https://github.com/GitSquared/edex-ui/wiki/userData)`/keyboards` folder and clicking/tapping a layout file on the filesystem display, but you will need to edit your [settings file](https://github.com/GitSquared/edex-ui/wiki/settings.json) to make any change permanent.
 
 ## Keyboard layout codes
 Keyboard layouts are identified by a code with the format `language-REGION`*, eg: `en-US` for American English.
