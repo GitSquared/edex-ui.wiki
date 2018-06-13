@@ -29,11 +29,11 @@ Each key contains `name` and `cmd` properties, and sometimes prefixed `name` and
 
 `shift_` is the "less important" prefix, and `fn_` the "most important".
 
-When the keyboard is in a "special" state - when a key like Shift, Control or Alt is pressed - the correctly prefixed property is used. If that property doesn't exist, the next available property is used, following the importance order.
+When a special key (Shift,Control,Alt...) is in use, the matching prefixed cmd property will be used. If multiple special keys are active and the key has multiple matching prefixed properties, the "most important" one will be used.
 
-`name` is the text to display on the key, and `cmd` is the sequence to send to the shell.
+There is also and additional prefix `capslck_` that will replace the `shift_` property if the shift command is locked (caps-lock). It is mostly used to allow typing uppercase diacritics like "É".
 
-There is an additional property useful on latin keyboards with accents: `capslck_cmd`. It allows for instance to type a "É" character on the French keyboard.
+Prefixed or not, `name` is the text to display on the key, and `cmd` is the sequence to send to the shell.
 
 Since sequences for special keys like delete, enter, or control+A are invalid JSON characters, special `~~~CTRLSEQx~~~` sequences (where `x` is an integer from 1 to 21) are used instead. They are replaced by the correct UTF8 character by the parser. The list of all CTRLSEQ characters is on the fifth line of [keyboard.class.js](https://github.com/GitSquared/edex-ui/tree/master/src/classes/keyboard.class.js). You might need a special text editor to see them correctly.
 
