@@ -111,6 +111,23 @@ Provided themes' names might or might not be references to science-fiction movie
     <td>allowTransparency</td>
     <td>(boolean) Whether to allow the background to be (semi-)transparent.</td>
   </tr>
+  <tr>
+    <td rowspan="4"><br>globe</td>
+    <td>base</td>
+    <td>Base color for the continents.</td>
+  </tr>
+  <tr>
+    <td>marker</td>
+    <td>Color for the position marker.</td>
+  </tr>
+  <tr>
+    <td>pin</td>
+    <td>Color for the pins on the globe representing the current location and the locations of remote connections.</td>
+  </tr>
+  <tr>
+    <td>satellite</td>
+    <td>(unused) Color for satellites orbiting the globe.</td>
+  </tr>
 </table></div>
 
 *Please see [the Fonts page](https://github.com/GitSquared/edex-ui/wiki/Fonts) for more information about available fonts.
