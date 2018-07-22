@@ -126,7 +126,7 @@ Provided themes' names might or might not be references to science-fiction movie
   </tr>
   <tr>
     <td>satellite</td>
-    <td>(unused) Color for satellites orbiting the globe.</td>
+    <td>Color for satellites orbiting the globe.</td>
   </tr>
 </table></div>
 
