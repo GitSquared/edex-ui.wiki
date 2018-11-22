@@ -23,9 +23,10 @@ The layout is organized by rows (see below). Each row contains an array of keys 
 Each key contains `name` and `cmd` properties, and sometimes prefixed `name` and `cmd` properties. Valid prefixes are:
 
 1. `fn_`
-2. `alt_`
-3. `ctrl_`
-4. `shift_`
+2. `altshift_`
+3. `alt_`
+4. `ctrl_`
+5. `shift_`
 
 `shift_` is the "less important" prefix, and `fn_` the "most important".
 
