@@ -7,5 +7,6 @@ cwd | (a directory path) | [userData](https://github.com/GitSquared/edex-ui/wiki
 keyboard | (a [keyboard layout code](https://github.com/GitSquared/edex-ui/wiki/Keyboard-layouts)) | `en-US` | Which keyboard layout to use.
 theme | (a [theme](https://github.com/GitSquared/edex-ui/wiki/Themes) name) | `tron` | Which theme to load.
 port | (a valid port number) | `3000` | The port to use for the websocket connection between your shell and the UI.
+monitor | (a number) | `null` | Which monitor to spawn eDEX on. If the provided value is not a valid number, will default to the system's primary display.
 allowWindowed | (a boolean) | `false` | Allow using the `F11` key to switch eDEX to windowed mode.
 experimentalFeatures | (a boolean) | `false` | Toggle Chrome's experimental web features. Useful for ***very*** advanced theming. May introduce security risks.
