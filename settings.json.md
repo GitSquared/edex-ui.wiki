@@ -2,7 +2,7 @@ The settings.json file stores all your parameters. This file is located in [user
 
 Key | Expected value | Default value | Description
 --- | -------------- | ------------- | -----------
-shell | (any CLI application) | `bash` or `powershell.exe` | The program to run in the "main shell" window.
+shell | (any CLI application) | `bash` or `powershell.exe` | The program to run in the "main shell" window. Parameters are supported (e.g `bash -c fish`)
 cwd | (a directory path) | [userData](https://github.com/GitSquared/edex-ui/wiki/userData) | The Current Working Directory in which the shell program will be started.
 keyboard | (a [keyboard layout code](https://github.com/GitSquared/edex-ui/wiki/Keyboard-layouts)) | `en-US` | Which keyboard layout to use.
 theme | (a [theme](https://github.com/GitSquared/edex-ui/wiki/Themes) name) | `tron` | Which theme to load.
