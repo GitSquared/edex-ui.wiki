@@ -89,7 +89,7 @@ Provided themes' names might or might not be references to science-fiction movie
   </tr>
   <tr>
     <td>foreground</td>
-    <td>Color for regular terminal text.<br></td>
+    <td>Color for regular terminal text.**<br></td>
   </tr>
   <tr>
     <td>background</td>
@@ -131,6 +131,8 @@ Provided themes' names might or might not be references to science-fiction movie
 </table></div>
 
 *Please see [the Fonts page](https://github.com/GitSquared/edex-ui/wiki/Fonts) for more information about available fonts.
+
+**Please see [this comment](https://github.com/GitSquared/edex-ui/issues/287#issuecomment-441426617) if you're interested in more in-depth customization of the terminal color scheme.
 
 ### `injectCSS`: hack away
 In addition to the values listed above, a theme file can also provide an `injectCSS` string - *this is where the fun begins*.
