@@ -9,5 +9,6 @@ theme | (a [theme](https://github.com/GitSquared/edex-ui/wiki/Themes) name) | `t
 port | (a valid port number) | `3000` | The port to use for the websocket connection between your shell and the UI.
 pingAddr | (a valid IPv4 address) | `1.1.1.1` | Which address to use for testing Internet connectivity (default is Cloudflare's DNS)
 monitor | (a number) | `null` | Which monitor to spawn eDEX on. If the provided value is not a valid number, will default to the system's primary display.
+nointro | (a boolean) | `false` | Whether to skip the intro boot log & title screen. Also available as a `--nointro` command line switch.
 allowWindowed | (a boolean) | `false` | Allow using the `F11` key to switch eDEX to windowed mode.
 experimentalFeatures | (a boolean) | `false` | Toggle Chrome's experimental web features. Useful for ***very*** advanced theming. May introduce security risks.
