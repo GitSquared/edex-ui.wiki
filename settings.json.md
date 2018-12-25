@@ -7,7 +7,8 @@ cwd | (a directory path) | [userData](https://github.com/GitSquared/edex-ui/wiki
 env | (an array) | `undefined` | Replace the default settings for the shell's environment variables. Undefined falls back to eDEX's inherited env.
 keyboard | (a [keyboard layout code](https://github.com/GitSquared/edex-ui/wiki/Keyboard-layouts)) | `en-US` | Which keyboard layout to use.
 theme | (a [theme](https://github.com/GitSquared/edex-ui/wiki/Themes) name) | `tron` | Which theme to load.
-audio | (a boolean) | `false` | Whether to activate sound effects or not.
+audio | (a boolean) | `true` | Whether to activate sound effects or not.
+extraAudio | (a boolean) | `false` | Whether to activate extra sound effects. Most of them are repeating background loops and extra tracks you may not want to activate if you're using eDEX for long periods of time.
 port | (a valid port number) | `3000` | The port to use for the websocket connection between your shell and the UI.
 pingAddr | (a valid IPv4 address) | `1.1.1.1` | Which address to use for testing Internet connectivity (default is Cloudflare's DNS)
 monitor | (a number) | `null` | Which monitor to spawn eDEX on. If the provided value is not a valid number, will default to the system's primary display.
