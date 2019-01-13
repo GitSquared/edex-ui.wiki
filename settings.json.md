@@ -1,7 +1,9 @@
 The settings.json file stores all your parameters. This file is located in [userData](https://github.com/GitSquared/edex-ui/wiki/userData)`/settings.json`.
 
+*Note: Since version 2.0.0, you can edit all the settings option directly in eDEX without manually editing the file. To access the settings editor, either use the `CommandOrCtrl+Shift+S` keyboard shortcut, or navigate to the [userData](https://github.com/GitSquared/edex-ui/wiki/userData) folder in the filesystem display and touch/click the `settings.json` file.*
+
 The file is written on first start with only the necessary options, but there is a lot more you can customize in here.
-**Listed below are all the accepted key/value pairs and what they affect.**
+Listed below are all the accepted key/value pairs and what they affect.
 
 Please note that incorrectly filling this file (for example with wrong types of values) might crash eDEX on start; if that happens, you can always delete the file and it will be written again with the default values next time you start eDEX.
 
