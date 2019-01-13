@@ -1,4 +1,10 @@
-The settings.json file stores all your parameters. This file is located in [userData](https://github.com/GitSquared/edex-ui/wiki/userData)`/settings.json`. Listed below are the accepted key/value pairs and what they affect.
+The settings.json file stores all your parameters. This file is located in [userData](https://github.com/GitSquared/edex-ui/wiki/userData)`/settings.json`.
+
+The file is written on first start with only the necessary options, but there is a lot more you can customize in here.
+**Listed below are all the accepted key/value pairs and what they affect.**
+
+Please note that incorrectly filling this file (for example with wrong types of values) might crash eDEX on start; if that happens, you can always delete the file and it will be written again with the default values next time you start eDEX.
+
 
 Key | Expected value | Default value | Description
 --- | -------------- | ------------- | -----------
@@ -15,4 +21,5 @@ monitor | (a number) | `null` | Which monitor to spawn eDEX on. If the provided 
 nointro | (a boolean) | `false` | Whether to skip the intro boot log & title screen. Also available as a `--nointro` command line switch.
 iface | (the name of a network interface) | `null` | Select a custom network interface for monitoring. If this value is not a valid string, or if the selected interface disappears while eDEX is running, the monitor will fallback to automatic detection (the first external interface with a valid IPv4 and MAC address)
 allowWindowed | (a boolean) | `false` | Allow using the `F11` key to switch eDEX to windowed mode.
+excludeSelfFromToplist | (a boolean) | `false` | If set to true, eDEX-UI processes will be excluded from the "top processes" monitor.
 experimentalFeatures | (a boolean) | `false` | Toggle Chrome's experimental web features. Useful for ***very*** advanced theming. May introduce security risks.
