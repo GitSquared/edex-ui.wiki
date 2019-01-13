@@ -13,4 +13,5 @@ Key combination | Effect
 `CommandOrCtrl+3` | Switch to tab #3.
 `CommandOrCtrl+4` | Switch to tab #4.
 `CommandOrCtrl+5` | Switch to tab #5.
+`CommandOrCtrl+Shift+s` | Open in-UI settings editor.
 `CommandOrCtrl+Shift+i` | Open Chromium Dev Tools (for debugging purposes).
