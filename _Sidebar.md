@@ -5,4 +5,4 @@
 ### Misc
 - [userData](https://github.com/GitSquared/edex-ui/wiki/userData)
 - [Fonts](https://github.com/GitSquared/edex-ui/wiki/Fonts)
-- [Physical keyboard shortcuts](https://github.com/GitSquared/edex-ui/wiki/Physical-keyboard-shortcuts)
+- [Keyboard shortcuts](https://github.com/GitSquared/edex-ui/wiki/Keyboard-shortcuts)
