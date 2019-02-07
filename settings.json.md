@@ -25,5 +25,6 @@ nointro | (a boolean) | `false` | Whether to skip the intro boot log & title scr
 iface | (the name of a network interface) | `null` | Select a custom network interface for monitoring. If this value is not a valid string, or if the selected interface disappears while eDEX is running, the monitor will fallback to automatic detection (the first external interface with a valid IPv4 and MAC address)
 allowWindowed | (a boolean) | `false` | Allow using the `F11` key to switch eDEX to windowed mode.
 excludeSelfFromToplist | (a boolean) | `false` | If set to true, eDEX-UI processes will be excluded from the "top processes" monitor.
+hideDotfiles | (a boolean) | `false` | If set to true, files and directories starting with a dot (.) won't be displayed in the filesystem browser.
 experimentalGlobeFeatures | (a boolean) | `false` | Toggle experimental features for the network globe. See #397
 experimentalFeatures | (a boolean) | `false` | Toggle Chrome's experimental web features. Useful for ***very*** advanced theming. May introduce security risks.
