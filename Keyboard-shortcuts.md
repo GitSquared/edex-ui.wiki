@@ -1,4 +1,6 @@
-eDEX-UI supports some global shortcuts when a physical keyboard is plugged in.
+eDEX-UI supports a bunch of keyboard shortcuts that can be used both with a physical keyboard and the tactile one.
+
+*(Keyboard shortcuts used to be physical-only up to v2.1.0, where support for shortcuts on the touch keyboard was added.)*
 
 Key combination | Effect
 --------------- | ------
