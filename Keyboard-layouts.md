@@ -52,12 +52,16 @@ Here is a key example:
 }
 ```
 ## Modifiers
-To write special latin characters such as "ô" or "Ë", the keyboard parser understand the following escape sequences:
+To write special latin characters such as "ô" or "Ë", greek letters or other specific characters, the keyboard parser understand some escape sequences as "modifiers" that will trigger the next key to be mapped to a different character subset:
 
 * `ESCAPED|-- CIRCUM`
 * `ESCAPED|-- TREMA`
+* `ESCAPED|-- ACUTE`
+* `ESCAPED|-- BREVE`
+* `ESCAPED|-- CARON`
+* etc... (about 13 modifiers available at time of writing)
 
-When triggered, the next character will be converted to its diacritic variant (if there is one). Please refer to the [source file](https://github.com/GitSquared/edex-ui/blob/master/src/classes/keyboard.class.js#L454) to see available modifiers.
+Please refer to the [source file](https://github.com/GitSquared/edex-ui/blob/master/src/classes/keyboard.class.js#L454) to see available modifiers.
 
 ## Icons
 The layout parser supports placing icons instead of text on the keys, by using an `ESCAPED|-- ICON: (icon name)` command in the key's `name` property.
