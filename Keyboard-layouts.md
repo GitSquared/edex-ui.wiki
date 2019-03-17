@@ -51,10 +51,17 @@ Here is a key example:
     "alt_cmd": "~~~CTRLSEQ1~~~r"
 }
 ```
-## About latin diacritics
+## Modifiers
 To write special latin characters such as "ô" or "Ë", the keyboard parser understand the following escape sequences:
 
 * `ESCAPED|-- CIRCUM`
 * `ESCAPED|-- TREMA`
 
-When triggered, the next character will be converted to its diacritic variant (if there is one). Currently support for diacritics is limited to what's useful to the French keyboard.
+When triggered, the next character will be converted to its diacritic variant (if there is one). Please refer to the [source file](https://github.com/GitSquared/edex-ui/blob/master/src/classes/keyboard.class.js#L454) to see available modifiers.
+
+## Icons
+The layout parser supports placing icons instead of text on the keys, by using an `ESCAPED|-- ICON: (icon name)` command in the key's `name` property.
+
+Currently icon support is limited to arrows (`ARROW_UP`, `ARROW_DOWN`, `ARROW_LEFT` and `ARROW_RIGHT`).
+
+Icons are hard-coded into the parser.
