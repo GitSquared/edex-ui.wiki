@@ -22,6 +22,7 @@ port | (a valid port number) | `3000` | The port to use for the websocket connec
 pingAddr | (a valid IPv4 address) | `1.1.1.1` | Which address to use for testing Internet connectivity (default is Cloudflare's DNS)
 monitor | (a number) | `null` | Which monitor to spawn eDEX on. If the provided value is not a valid number, will default to the system's primary display.
 nointro | (a boolean) | `false` | Whether to skip the intro boot log & title screen. Also available as a `--nointro` command line switch.
+nocursor | (a boolean) | `false` | Hide the on-screen cursor. Intended for users of a touch screen. Also available as a `--nocursor` command line switch.
 iface | (the name of a network interface) | `null` | Select a custom network interface for monitoring. If this value is not a valid string, or if the selected interface disappears while eDEX is running, the monitor will fallback to automatic detection (the first external interface with a valid IPv4 and MAC address)
 allowWindowed | (a boolean) | `false` | Allow using the `F11` key to switch eDEX to windowed mode.
 excludeSelfFromToplist | (a boolean) | `false` | If set to true, eDEX-UI processes will be excluded from the "top processes" monitor.
