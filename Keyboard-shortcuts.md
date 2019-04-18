@@ -17,4 +17,5 @@ Key combination | Effect
 `CommandOrCtrl+5` | Switch to tab #5.
 `CommandOrCtrl+Shift+S` | Open in-UI settings editor.
 `CommandOrCtrl+Shift+H` | Toggle hidden files and directories in the file browser.
+`CommandOrCtrl+Shift+P` | Toggle the on-screen keyboard's "Password Mode", that allows you to safely type sensitive information even if your screen might be recorded (disables visual input feedback).
 `CommandOrCtrl+Shift+I` | Open Chromium Dev Tools (for debugging purposes).
