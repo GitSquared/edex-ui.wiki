@@ -2,8 +2,9 @@ eDEX-UI supports a bunch of keyboard shortcuts that can be used both with a phys
 
 *(Keyboard shortcuts used to be physical-only up to v2.1.0, where support for shortcuts on the touch keyboard was added.)*
 
-Key combination | Effect
+Trigger         | Action
 --------------- | ------
+`CommandOrCtrl+Shift+K` | Show available keyboard shortcuts.
 `Ctrl+Shift+C` | Copy selected buffer from the terminal.
 `Command+C` | Copy shortcut for macOS.
 `Ctrl+Shift+V` | Paste system clipboard to the terminal.
