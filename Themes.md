@@ -133,6 +133,7 @@ Provided themes' names might or might not be references to science-fiction movie
 *Please see [the Fonts page](https://github.com/GitSquared/edex-ui/wiki/Fonts) for more information about available fonts.
 
 **Please see [this comment](https://github.com/GitSquared/edex-ui/issues/287#issuecomment-441426617) if you're interested in more in-depth customization of the terminal color scheme.
+You can also use [terminal color filters](https://github.com/GitSquared/edex-ui/wiki/Terminal-color-filters).
 
 ### `injectCSS`: hack away
 In addition to the values listed above, a theme file can also provide an `injectCSS` string - *this is where the fun begins*.
