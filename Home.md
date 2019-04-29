@@ -10,4 +10,5 @@ If you made a great theme or added support for another keyboard language, fork t
 ### Misc
 - [userData](https://github.com/GitSquared/edex-ui/wiki/userData)
 - [Fonts](https://github.com/GitSquared/edex-ui/wiki/Fonts)
+- [Terminal color filters](https://github.com/GitSquared/edex-ui/wiki/Terminal-color-filters)
 - [Keyboard shortcuts](https://github.com/GitSquared/edex-ui/wiki/Keyboard-shortcuts)
