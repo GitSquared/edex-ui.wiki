@@ -18,5 +18,6 @@ Trigger         | Action
 `Ctrl+5` | Switch to tab #5.
 `Ctrl+Shift+S` | Open in-UI settings editor.
 `Ctrl+Shift+H` | Toggle hidden files and directories in the file browser.
+`Ctrl+Shift+L` | Toggle between list and grid view in the file browser.
 `Ctrl+Shift+P` | Toggle the on-screen keyboard's "Password Mode", that allows you to safely type sensitive information even if your screen might be recorded (disables visual input feedback).
 `Ctrl+Shift+I` | Open Chromium Dev Tools (for debugging purposes).
