@@ -20,6 +20,7 @@ audio | (a boolean) | `true` | Whether to activate sound effects or not.
 disableFeedbackAudio | (a boolean) | `false` | Toggle for "feedback" sound effects like input/output and keyboard touch sounds.
 port | (a valid port number) | `3000` | The port to use for the websocket connection between your shell and the UI.
 pingAddr | (a valid IPv4 address) | `1.1.1.1` | Which address to use for testing Internet connectivity (default is Cloudflare's DNS)
+clockHours | (number 12 or 24) | `24` | Display the clock in 12 or 24-hours format.
 monitor | (a number) | `null` | Which monitor to spawn eDEX on. If the provided value is not a valid number, will default to the system's primary display.
 nointro | (a boolean) | `false` | Whether to skip the intro boot log & title screen. Also available as a `--nointro` command line switch.
 nocursor | (a boolean) | `false` | Hide the on-screen cursor. Intended for users of a touch screen. Also available as a `--nocursor` command line switch.
