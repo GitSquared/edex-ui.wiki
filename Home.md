@@ -5,10 +5,11 @@ If you made a great theme or added support for another keyboard language, fork t
 
 ### Customization
 - [The settings file](https://github.com/GitSquared/edex-ui/wiki/settings.json)
-- [Keyboard layouts](https://github.com/GitSquared/edex-ui/wiki/Keyboard-layouts)
 - [Themes](https://github.com/GitSquared/edex-ui/wiki/Themes)
+- [Keyboard layouts](https://github.com/GitSquared/edex-ui/wiki/Keyboard-layouts)
+- [Keyboard shortcuts](https://github.com/GitSquared/edex-ui/wiki/Keyboard-shortcuts)
+### Advanced
+- [Terminal color filters](https://github.com/GitSquared/edex-ui/wiki/Terminal-color-filters)
 ### Misc
 - [userData](https://github.com/GitSquared/edex-ui/wiki/userData)
 - [Fonts](https://github.com/GitSquared/edex-ui/wiki/Fonts)
-- [Terminal color filters](https://github.com/GitSquared/edex-ui/wiki/Terminal-color-filters)
-- [Keyboard shortcuts](https://github.com/GitSquared/edex-ui/wiki/Keyboard-shortcuts)
