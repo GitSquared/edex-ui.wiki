@@ -26,6 +26,7 @@ nointro | (a boolean) | `false` | Whether to skip the intro boot log & title scr
 nocursor | (a boolean) | `false` | Hide the on-screen cursor. Intended for users of a touch screen. Also available as a `--nocursor` command line switch.
 iface | (the name of a network interface) | `null` | Select a custom network interface for monitoring. If this value is not a valid string, or if the selected interface disappears while eDEX is running, the monitor will fallback to automatic detection (the first external interface with a valid IPv4 and MAC address)
 allowWindowed | (a boolean) | `false` | Allow using the `F11` key to switch eDEX to windowed mode.
+keepGeometry | (a boolean) | `true` | Try to keep a 16:9 aspect ratio in windowed mode.
 excludeThreadsFromToplist | (a boolean) | `true` | Display threads in the top processes list
 hideDotfiles | (a boolean) | `false` | If set to true, files and directories starting with a dot (.) won't be displayed in the filesystem browser.
 fsListView | (a boolean) | `false` | Show files in a more detailed list instead of an icon grid in the filesystem browser.
