@@ -30,5 +30,6 @@ keepGeometry | (a boolean) | `true` | Try to keep a 16:9 aspect ratio in windowe
 excludeThreadsFromToplist | (a boolean) | `true` | Display threads in the top processes list
 hideDotfiles | (a boolean) | `false` | If set to true, files and directories starting with a dot (.) won't be displayed in the filesystem browser.
 fsListView | (a boolean) | `false` | Show files in a more detailed list instead of an icon grid in the filesystem browser.
+username | (a string) | `undefined` | Override the name used in the welcome message; normally your OS-level username is used.
 experimentalGlobeFeatures | (a boolean) | `false` | Toggle experimental features for the network globe. See #397
 experimentalFeatures | (a boolean) | `false` | Toggle Chrome's experimental web features. Useful for ***very*** advanced theming. May introduce security risks.
