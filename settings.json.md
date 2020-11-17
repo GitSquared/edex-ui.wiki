@@ -18,6 +18,7 @@ keyboard | (a [keyboard layout code](https://github.com/GitSquared/edex-ui/wiki/
 theme | (a [theme](https://github.com/GitSquared/edex-ui/wiki/Themes) name) | `tron` | Which theme to load.
 termFontSize | (an integer) | `15` | Size of the terminal text in pixels.
 audio | (a boolean) | `true` | Whether to activate sound effects or not.
+audioVolume | (a string w/ a number between 0.0 and 1.0) | `1.0` | App-wide audio volume for sound effects.
 disableFeedbackAudio | (a boolean) | `false` | Toggle for "feedback" sound effects like input/output and keyboard touch sounds.
 port | (a valid port number) | `3000` | The port to use for the websocket connection between your shell and the UI.
 pingAddr | (a valid IPv4 address) | `1.1.1.1` | Which address to use for testing Internet connectivity (default is Cloudflare's DNS)
