@@ -10,7 +10,8 @@ Please note that incorrectly filling this file (for example with wrong types of 
 
 Key | Expected value | Default value | Description
 --- | -------------- | ------------- | -----------
-shell | (any CLI application) | `bash` or `powershell.exe` | The program to run in the "main shell" window. Parameters are supported (e.g `bash -c fish`)
+shell | (any CLI application) | `bash` or `powershell.exe` | The program to run in the "main shell" window.)
+shellArgs | (a string) | `''` | Parameters to pass to the shell. e.g: `'--login'`
 cwd | (a directory path) | [userData](https://github.com/GitSquared/edex-ui/wiki/userData) | The Current Working Directory in which the shell program will be started.
 env | (an array) | `undefined` | Replace the default settings for the shell's environment variables. Undefined falls back to eDEX's inherited env.
 keyboard | (a [keyboard layout code](https://github.com/GitSquared/edex-ui/wiki/Keyboard-layouts)) | `en-US` | Which keyboard layout to use.
